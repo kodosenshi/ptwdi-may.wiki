@@ -13,12 +13,11 @@
 ## In Class Work  
 
 **Preview**  
-Use this link to see the rendered index.html example
-[index.html (rendered)](https://kodosenshi.github.io/ptwdi-may/)
+Use this link to see the [index.html](https://kodosenshi.github.io/ptwdi-may/) file we worked on in class. The link to the raw code is below.
 
      
 **Code**  
-[raw code link](https://github.com/kodosenshi/ptwdi-may/blob/master/index.html)
+[raw code](https://github.com/kodosenshi/ptwdi-may/blob/master/index.html)
 
 ```html
 <!DOCTYPE html>
