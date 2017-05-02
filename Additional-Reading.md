@@ -23,6 +23,25 @@ Lets use this as a resource of links, we'll add to it as we go along.
     Is your markup valid? Fine for when you're first starting, we'll use local tools as we progress.
 
 
+## CSS
+
+* **Code Academy: Great reference site**      
+    [https://www.codecademy.com/learn/web](https://www.codecademy.com/learn/web)  
+
+* **Team Tree House: Great reference and learning site**      
+    [https://teamtreehouse.com/library/css-basics](https://teamtreehouse.com/library/css-basics)  
+
+    https://teamtreehouse.com/library/css-basics
+
+* **CSS Tricks: Awesome site with great professional insight**      
+    [https://css-tricks.com](https://css-tricks.com/)  
+    [https://css-tricks.com/almanac/](https://css-tricks.com/almanac/)
+
+
+
+
+   
+
 
 
 
