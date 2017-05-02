@@ -14,8 +14,8 @@
 
 Code  
 Use this link to see the code we did in class, I've added some comments to the code  
-* [index.html code](https://github.com/kodosenshi/ptwdi-may/blob/master/index.html)  
+* [index.html (code)](https://github.com/kodosenshi/ptwdi-may/blob/master/index.html)  
 
 Preview  
 Use this link to see the rendered index.html example
-* [index.html rendered](https://kodosenshi.github.io/ptwdi-may/)
+* [index.html (rendered)](https://kodosenshi.github.io/ptwdi-may/)
