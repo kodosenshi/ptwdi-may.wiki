@@ -4,7 +4,9 @@
 
 * [CSS Basics](https://canvas.instructure.com/courses/1147990/modules/items/12258746)
 * [CSS Layout](https://canvas.instructure.com/courses/1147990/modules/items/12258747)
-* [CSS Resets](https://canvas.instructure.com/courses/1147990/modules/items/12258748)
+* [CSS Resets](https://canvas.instructure.com/courses/1147990/modules/items/12258748)  
+
+**[Eric Myer Reset](http://meyerweb.com/eric/tools/css/reset/index.html)**
 
 **Homework** 
 
