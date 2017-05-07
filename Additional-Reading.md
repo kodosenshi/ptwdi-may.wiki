@@ -40,7 +40,11 @@ Lets use this as a resource of links, we'll add to it as we go along.
 
 * **CSS Tricks: Awesome site with great professional insight**      
     [https://css-tricks.com](https://css-tricks.com/)  
-    [https://css-tricks.com/almanac/](https://css-tricks.com/almanac/)
+    [https://css-tricks.com/almanac/](https://css-tricks.com/almanac/)  
+
+* **A List Apart: Great reference site - More on Responsive Design **      
+    [https://alistapart.com/article/responsive-web-designbasics](https://alistapart.com/article/responsive-web-design)  
+
 
 
 
