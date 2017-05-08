@@ -1,14 +1,13 @@
 
 ## New Example
 
-This is a simple example of an Onion news article.
+This is a simple example of an Onion news article. It uses a mobile first approach.
 
 [View Example](https://kodosenshi.github.io/ptwdi-may/onion.html)   
 
 - - -
 
 **HTML**
-
 ```html
 <!DOCTYPE html>
 <html lang="en">
