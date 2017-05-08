@@ -29,6 +29,9 @@ I've added a complete example of what we talked about today. The code for this e
 
 [https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)  
 
+Advanced Layout using Flexbox
+[https://github.com/kodosenshi/ptwdi-may/wiki/May-7-flexbox](https://github.com/kodosenshi/ptwdi-may/wiki/May-7-flexbox)
+
 - - -
 Below is an screenshot of an example for iPhone 5 taken from Chrome in emulation mode. Learn how to use this! Its great for simple responsive debugging when you don't have a device or a simulator.    
 
