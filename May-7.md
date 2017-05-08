@@ -14,6 +14,7 @@
 - - -
 Which is a fluid layout? Which is an adaptive layout?   
 ![Fluid/Adaptive Layouts](https://cdn.css-tricks.com/wp-content/uploads/2015/11/rwd-vs-adapt-example.gif "Fluid/Adaptive Layouts")
+
 - - -
 There is some discussion in the definition of Responsive vs Adapative Design. Please do some research to figure out what you think the differences are, or if there are any differences.
 - - -
@@ -26,8 +27,12 @@ Use skills learned from CSS Layouts and Resets to enhance News Article
 
 I've added a complete example of what we talked about today. The code for this example is below, you can also find the code in this repo! Start to poke around, we'll be getting into git and github this week!! This example includes a fixed header, using floats for an image gallery, media queries for responsive/adaptive layouts and a couple other tricks. Be sure to read the comments in the code!!
 
-[https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)
+[https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)  
 
+- - -
+Be sure resize the window and pay attention to how the layout changes at different sizes (Breakpoints). Below is an screenshot of an example for iPhone 5 take for Chrome in emulation mode.   
+![Adaptive Layouts - with 3 Breakpoints](gallery-layout.png "Fluid/Adaptive Layouts")
+- - -
 **HTML**
 
 
