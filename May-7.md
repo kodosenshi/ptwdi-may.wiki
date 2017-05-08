@@ -24,7 +24,12 @@ Use skills learned from CSS Layouts and Resets to enhance News Article
 - - -
 ## In Class Work  
 
+I've added a complete example of what we talked about today. The code for this example is below, you can also find the code in this repo! Start to poke around, we'll be getting into git and github this week!! This example includes a fixed header, using floats for an image gallery, media queries for responsive/adaptive layouts and a couple other tricks. Be sure to read the comments in the code!!
+
+[https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)
+
 **HTML**
+
 
 ```html
 <!DOCTYPE html>
