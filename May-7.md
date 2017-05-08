@@ -30,7 +30,7 @@ I've added a complete example of what we talked about today. The code for this e
 [https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)  
 
 - - -
-Be sure resize the window and pay attention to how the layout changes at different sizes (Breakpoints). Below is an screenshot of an example for iPhone 5 take for Chrome in emulation mode.   
+Be sure resize the window and pay attention to how the layout changes at different sizes (Breakpoints). Below is an screenshot of an example for iPhone 5 taken from Chrome in emulation mode. Learn how to use this! Its great for simple responsive debugging when you don't have a device or a simulator.   
 ![Adaptive Layouts - with 3 Breakpoints](gallery-layout.png "Fluid/Adaptive Layouts")
 - - -
 **HTML**
