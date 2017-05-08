@@ -174,10 +174,3 @@ p {
 }
 
 ```
-
-
-[Great Reference for Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)   
-
-
-**CSS Grid**: Is the latest and most powerful layout tool in CSS. Its not quite ready for production but you should start learning it this year!   
-[Great Reference for Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
