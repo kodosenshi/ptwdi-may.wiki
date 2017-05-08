@@ -23,7 +23,7 @@ There is some discussion in the definition of Responsive vs Adapative Design. Pl
 - - -
 **Homework** 
 
-* [Add Image Gallery To Personal Website](https://canvas.instructure.com/courses/1147990/assignments/6123592)
+* [Add Image Gallery To Personal Website](https://canvas.instructure.com/courses/1147990/assignments/6123592)   
 Enhance the image gallery we started in class and add to your personal website. 
 
 - - -
