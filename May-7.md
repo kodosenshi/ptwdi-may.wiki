@@ -148,7 +148,7 @@ body {
 }
 
 /* 
-  This use a self clearing trick 
+  This uses a self clearing trick 
   https://css-tricks.com/snippets/css/clear-fix/
   Because this container contains floated items,
   If we want this contain to maintain its height
