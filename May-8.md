@@ -8,6 +8,9 @@
 **Some Reference Sites**  
 
 **[Bootstrap CSS](http://getbootstrap.com/css/)**  
+
+What is this Bootstrap CDN used for??  
+**[Bootstrap CDN](https://www.bootstrapcdn.com/)**  
 **[This is Responsive Site](http://bradfrost.github.io/this-is-responsive/)**  
 **[9 Gifs about Responsive](https://www.fastcodesign.com/3038367/9-gifs-that-explain-responsive-design-brilliantly)**    
 **[Eric Myer Reset](http://meyerweb.com/eric/tools/css/reset/index.html)**  
@@ -25,3 +28,43 @@ Enhance the image gallery we started in class and add to your personal website.
 
 - - -
 ## In Class Work  
+
+[Bootstrap Example Grids](http://getbootstrap.com/examples/grid/)
+
+[Instructor Bootstrap Example](https://kodosenshi.github.io/ptwdi-may/bootstrap.html)
+
+```html
+<div class="row">
+        <div class="col col-md-12">.col-md-12</div>
+    </div>
+    <div class="row">
+        <div class="col col-md-8">.col-md-8</div>
+        <div class="col col-md-4">.col-md-4</div>
+    </div>
+    <div class="row">
+        <div class="col col-md-4 col-md-offset-4">.col-md-4</div>
+    </div>
+    <div class="row">
+        <div class="col col-md-4">.col-md-4</div>
+        <div class="col col-md-4">.col-md-4</div>
+        <div class="col col-md-4">.col-md-4</div>
+    </div>
+    <div class="row">
+        <div class="col col-md-6">.col-md-6 no offset</div>
+    </div>
+    <div class="row">
+        <div class="col col-md-6 col-md-offset-1">.col-md-6 .col-md-offset-1</div>
+    </div>
+    <div class="row">
+        <div class="col col-md-6 col-md-offset-2">.col-md-6 .col-md-offset-2</div>
+    </div>
+    <div class="row">
+        <div class="col 
+                    col-sm-6
+                    col-sm-offset-0
+                    col-md-6 
+                    col-md-offset-3 
+                    col-lg-12 
+                    col-lg-offset-0">.col-md-6 .col-md-offset-3</div>
+    </div>
+```
