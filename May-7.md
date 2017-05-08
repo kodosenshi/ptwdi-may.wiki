@@ -21,7 +21,13 @@ There is some discussion in the definition of Responsive vs Adapative Design. Pl
 **Homework** 
 
 * [Continue News Article](https://canvas.instructure.com/courses/1147990/assignments/6123602)
-Use skills learned from CSS Layouts and Resets to enhance News Article
+Use skills learned from CSS Layouts and Resets to enhance News Article  
+
+* [Continue Personal Website: About Page](https://canvas.instructure.com/courses/1147990/assignments/6123605)
+Use skills learned from CSS Layouts and Resets to enhance About Page  
+
+* [Instructor's News Article Example](https://github.com/kodosenshi/ptwdi-may/wiki/May-7-news)
+
 - - -
 ## In Class Work  
 
