@@ -1,8 +1,10 @@
 ## Flexbox Example - Fluid Responsive 
 
-This example takes the same simple image gallery and makes it more flexible using the more modern "Flexbox" layout instead of floats. If you're ready for something a bit more advanced, please read up and start using flexbox! Its definitely a more modern approach to layouts than using floats. All modern browsers (that you should care about) support flexbox. There may be some minor quirks between browser implementations so be sure to test in each browser.
+This example takes the same simple image gallery and makes it more flexible using the more modern "Flexbox" layout instead of floats. If you're ready for something a bit more advanced, please read up and start using flexbox! Its definitely a more modern approach to layouts than using floats. All modern browsers (that you should care about) support flexbox. There may be some minor quirks between browser implementations so be sure to test in each browser.   
 
-[Great Reference for Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+[View Flexbox Example](https://kodosenshi.github.io/ptwdi-may/flexbox.html)   
+
+- - -
 
 **HTML**
 
@@ -185,3 +187,6 @@ body {
   }
 }
 ```
+
+
+[Great Reference for Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
