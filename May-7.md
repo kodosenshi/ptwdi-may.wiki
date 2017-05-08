@@ -29,7 +29,7 @@ I've added a complete example of what we talked about today. The code for this e
 
 [https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)  
 
-Advanced Layout using Flexbox   
+**Advanced Layout using Flexbox**   
 [https://github.com/kodosenshi/ptwdi-may/wiki/May-7-flexbox](https://github.com/kodosenshi/ptwdi-may/wiki/May-7-flexbox)
 
 - - -
