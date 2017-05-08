@@ -83,7 +83,7 @@ Please read through this source code and notice comments on "resets" and "clearf
 /*
   We will learn more about this but we want to 
   reset the browser's (user-agent's) default styles
-  what styles you reset.
+  You determine what styles you reset, but below is a starting point.
 
   https://canvas.instructure.com/courses/1147990/files/50430132
 */
@@ -167,6 +167,7 @@ body {
   margin: 0 10px 10px 0;
 }
 
+/* What am I doing here!! Ask Myself, Fizal or Baba if you can't figure it out */
 .image-gallery-item:nth-child(3n) {
   margin-right: 0;
 }
