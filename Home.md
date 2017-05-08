@@ -3,3 +3,4 @@
 * [May 7 (CSS Part 2)](https://github.com/kodosenshi/ptwdi-may/wiki/May-7)
 * [May 7 - Advanced Example using Flexbox](https://github.com/kodosenshi/ptwdi-may/wiki/May-7-flexbox)
 * [May 7 - Example News Article](https://github.com/kodosenshi/ptwdi-may/wiki/May-7-news)
+* [May 8 - Advanced CSS](https://github.com/kodosenshi/ptwdi-may/wiki/May-8)
