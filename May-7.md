@@ -25,12 +25,13 @@ Use skills learned from CSS Layouts and Resets to enhance News Article
 - - -
 ## In Class Work  
 
-I've added a complete example of what we talked about today. The code for this example is below, you can also find the code in this repo! Start to poke around, we'll be getting into git and github this week!! This example includes a fixed header, using floats for an image gallery, media queries for responsive/adaptive layouts and a couple other tricks. Be sure to read the comments in the code!!
+I've added a complete example of what we talked about today. The code for this example is below, you can also find the code in this repo! Start to poke around, we'll be getting into git and github this week!! This example includes a fixed header, using floats for an image gallery, media queries for responsive/adaptive layouts and a couple other tricks. Be sure to read the comments in the code!! Also resize the window and pay attention to how the layout changes at different sizes (these are called Breakpoints). 
 
 [https://kodosenshi.github.io/ptwdi-may/css-layout.html](https://kodosenshi.github.io/ptwdi-may/css-layout.html)  
 
 - - -
-Be sure resize the window and pay attention to how the layout changes at different sizes (Breakpoints). Below is an screenshot of an example for iPhone 5 taken from Chrome in emulation mode. Learn how to use this! Its great for simple responsive debugging when you don't have a device or a simulator.   
+Below is an screenshot of an example for iPhone 5 taken from Chrome in emulation mode. Learn how to use this! Its great for simple responsive debugging when you don't have a device or a simulator.    
+
 ![Adaptive Layouts - with 3 Breakpoints](gallery-layout.png "Fluid/Adaptive Layouts")
 - - -
 **HTML**
