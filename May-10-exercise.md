@@ -7,7 +7,7 @@ To that end here is an exercise you can do to see how well you can use selectors
 This exercise makes use of the following selectors:
 
 * class selector `.a`
-* pseudo selectors `a:something`
+* pseudo selectors `a:something` eg: `a:hover`
 * adjacent sibling selector `a + b`
 * general sibling selector `a ~ b`
 * descendent selector `a  b`
