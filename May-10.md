@@ -2,7 +2,7 @@
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 
-* [Termianl Basics](https://canvas.instructure.com/courses/1147990/files/50430143)
+* [Terminal Basics](https://canvas.instructure.com/courses/1147990/files/50430143)
 * [Git Basics](https://canvas.instructure.com/courses/1147990/files/50430136)  
 - - -
 **Some Reference Sites**  

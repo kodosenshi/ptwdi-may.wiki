@@ -5,3 +5,4 @@
 * [May 7 - Example News Article](https://github.com/kodosenshi/ptwdi-may/wiki/May-7-news)
 * [May 8 - Advanced CSS](https://github.com/kodosenshi/ptwdi-may/wiki/May-8)
 * [May 10 - Terminal - Git](https://github.com/kodosenshi/ptwdi-may/wiki/May-10)
+* [May 10 - Exercise](https://github.com/kodosenshi/ptwdi-may/wiki/May-exercise)
