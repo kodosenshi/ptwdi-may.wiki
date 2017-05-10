@@ -4,7 +4,7 @@ You should continue to practice as much as you can your skills using selectors. 
 
 To that end here is an exercise you can do to see how well you can use selectors to match the image below. Download the project files, Add a NEW stylesheet to the html file that adds styles the matches as close as you can to the image below:  
 
-This exercise makes use of the following selectors:
+**This exercise makes use of the following selectors:**
 
 * class selector `.a`
 * pseudo selectors `a:something` eg: `a:hover`
@@ -13,7 +13,7 @@ This exercise makes use of the following selectors:
 * descendent selector `a  b`
 * attribute selector `[a=b]` 
 
-Please use these excellent sites as a reference:  
+**Please use these excellent sites as a reference:**  
 * [https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)  
 * [https://css-tricks.com/almanac/selectors/](https://css-tricks.com/almanac/selectors/)  
 
