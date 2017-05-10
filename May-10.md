@@ -114,7 +114,7 @@ Below are some of the most commonly used commands, you should be really familiar
       <tr>
         <td class="align_left"><code class="tt">rm &lt;file&gt;</code></td>
         <td class="align_left">Remove (delete) file
-        <br><a href="https://en.wikipedia.org/wiki/Cat_(Unix)">rm (Wikipedia)</a>
+        <br><a href="https://en.wikipedia.org/wiki/Rm_(Unix)">rm (Wikipedia)</a>
         </td>
         <td class="align_left"><code>$ rm foo</code></td>
       </tr>
