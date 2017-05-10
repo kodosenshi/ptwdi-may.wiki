@@ -54,9 +54,18 @@ Below are some of the most commonly used commands, you should be really familiar
         <td class="align_left">Append output to filename</td>
         <td class="align_left"><code>$ echo bar &gt;&gt; foo.txt</code></td>
       </tr>
+       <tr>
+        <td class="align_left"><code class="tt">less &lt;file&gt;</code></td>
+        <td class="align_left">View contents of file to screen, good for large files
+        <br><a href="https://en.wikipedia.org/wiki/Less_(Unix)">less (Wikipedia)</a>
+        </td>
+        <td class="align_left"><code>$ less hello.txt</code></td>
+      </tr>
       <tr>
         <td class="align_left"><code class="tt">cat &lt;file&gt;</code></td>
-        <td class="align_left">Print contents of file to screen</td>
+        <td class="align_left">Print contents of file to screen 
+        <br><a href="https://en.wikipedia.org/wiki/Cat_(Unix)">cat (Wikipedia)</a>
+        </td>
         <td class="align_left"><code>$ cat hello.txt</code></td>
       </tr>
       <tr>
@@ -66,7 +75,9 @@ Below are some of the most commonly used commands, you should be really familiar
       </tr>
       <tr>
         <td class="align_left"><code class="tt">ls -l</code></td>
-        <td class="align_left">List long form</td>
+        <td class="align_left">List long form
+        <br><a href="https://en.wikipedia.org/wiki/Ls_(Unix)">ls (Wikipedia)</a>
+        </td>
         <td class="align_left"><code>$ ls -l hello.txt</code></td>
       </tr>
       <tr>
@@ -81,27 +92,35 @@ Below are some of the most commonly used commands, you should be really familiar
       </tr>
       <tr>
         <td class="align_left"><code class="tt">touch &lt;file&gt;</code></td>
-        <td class="align_left">Create an empty file</td>
+        <td class="align_left">Create an empty file
+        <br><a href="https://en.wikipedia.org/wiki/Touch_(Unix)">touch (Wikipedia)</a>
+        </td>
         <td class="align_left"><code>$ touch foo</code></td>
       </tr>
       <tr>
         <td class="align_left"><code class="tt">mv &lt;old&gt; &lt;new&gt;</code></td>
-        <td class="align_left">Rename (move) from old to new</td>
+        <td class="align_left">Rename (move) from old to new
+        <br><a href="https://en.wikipedia.org/wiki/Mv_(Unix)">mv (Wikipedia)</a>
+        </td>
         <td class="align_left"><code>$ mv foo bar</code></td>
       </tr>
       <tr>
         <td class="align_left"><code class="tt">cp &lt;old&gt; &lt;new&gt;</code></td>
-        <td class="align_left">Copy old to new</td>
+        <td class="align_left">Copy old to new
+        <br><a href="https://en.wikipedia.org/wiki/Cp_(Unix)">cp (Wikipedia)</a>
+        </td>
         <td class="align_left"><code>$ cp foo bar</code></td>
       </tr>
       <tr>
         <td class="align_left"><code class="tt">rm &lt;file&gt;</code></td>
-        <td class="align_left">Remove (delete) file</td>
+        <td class="align_left">Remove (delete) file
+        <br><a href="https://en.wikipedia.org/wiki/Cat_(Unix)">rm (Wikipedia)</a>
+        </td>
         <td class="align_left"><code>$ rm foo</code></td>
       </tr>
       <tr>
         <td class="align_left"><code class="tt">rm -f &lt;file&gt;</code></td>
-        <td class="align_left">Force-remove file</td>
+        <td class="align_left">Force-remove file - **WARNING BE CAREFUL WITH THIS COMMAND, THERE IS NO TRASH CAN, IT'S IMMEDIATELY REMOVED.**</td>
         <td class="align_left"><code>$ rm -f bar</code></td>
       </tr>
     </tbody>
