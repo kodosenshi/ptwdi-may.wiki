@@ -13,7 +13,7 @@ This exercise makes use of the following selectors:
 * descendent selector `a  b`
 * attribute selector `[a=b]` 
 
-Please use these excellent site as a reference:  
+Please use these excellent sites as a reference:  
 * [https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)  
 * [https://css-tricks.com/almanac/selectors/](https://css-tricks.com/almanac/selectors/)  
 
