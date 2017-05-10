@@ -26,5 +26,6 @@ To that end here is an exercise you can do to see how well you can use selectors
 
 -----
 
-## Styled (This is what you want it to look like)
+## Styled (This is what you want it to look like)  
+[See Image Fullsize](https://raw.githubusercontent.com/wiki/kodosenshi/ptwdi-may/css-exercise.png)  
 ![Sample image](css-exercise.png "Sample image")
