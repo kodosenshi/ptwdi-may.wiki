@@ -11,6 +11,7 @@
 [Good Git flow Reference](https://www.atlassian.com/git/tutorials/comparing-workflows)  
 [Merge VS Rebase](https://www.atlassian.com/git/articles/git-team-workflows-merge-or-rebase)  
 [What is Fast Forwarding?](https://sandofsky.com/images/fast_forward.pdf)
+[Have Multiple Github Accounts?](http://everythingsysadmin.com/2017/01/two-github-accounts.html)  
 
 - - -
 Please take a look at the reference slides for more information. And practice! Create branches, push to github, create pull requests. Generally get a feel for how the git/github workflow works.  
