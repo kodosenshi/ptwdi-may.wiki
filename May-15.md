@@ -1,6 +1,6 @@
 ### Day 11: Javascript!!
 
-**Bash Git Prompt**
+**Bash Git Prompt**  
 Sometimes its helpful to see some information about your git state in your shell prompt, there are various tools out there to do this, If you'd like to use this see Fizal for help if you have trouble installing yourself.  
 
 [https://github.com/magicmonty/bash-git-prompt](https://github.com/magicmonty/bash-git-prompt)
