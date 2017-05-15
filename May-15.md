@@ -26,3 +26,23 @@ I'll be using Codepen as we start getting into interactive programming using Jav
 For today's class the link is:  
 
 [Codepen](https://codepen.io/kodosenshi/professor/ace7595462fbaff315ebd76e2a0de132) 
+
+- - -   
+
+![](pseudocode.png)   
+
+**What is Pseudocode?**  
+
+Pseudocode is an informal high-level description of a computer program or other algorithm. Its a way to define the simple structure of your code before actually writing formal code. For example to open a file and read each line:
+
+```
+open file into buffer
+for every line in buffer
+  read line
+  if line is empty
+    skip
+  else
+    print line
+end for
+close file
+```
