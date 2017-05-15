@@ -28,6 +28,8 @@ For today's class the link is:
 [Codepen](https://codepen.io/kodosenshi/professor/ace7595462fbaff315ebd76e2a0de132) 
 
 - - -   
+### Pseudocode
+Before coding you should be thinking about the problem you are solving and the solution to that specific problem. Using **Pseudocode** can help you clarifiy your ideas and potential problem areas.
 
 ![](pseudocode.png)   
 
