@@ -7,4 +7,4 @@
 * [May 10 - Terminal - Git](https://github.com/kodosenshi/ptwdi-may/wiki/May-10)
 * [May 10 - Exercise](https://github.com/kodosenshi/ptwdi-may/wiki/May-10-exercise)
 * [May 14 - Git/Github](https://github.com/kodosenshi/ptwdi-may/wiki/May-14)
-* [May 15 - Git/Github](https://github.com/kodosenshi/ptwdi-may/wiki/May-15)
+* [May 15 - Intro Programming/Javascript](https://github.com/kodosenshi/ptwdi-may/wiki/May-15)
