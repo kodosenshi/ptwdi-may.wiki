@@ -49,4 +49,4 @@ end for
 close file
 ```    
 
-Don't be afraid to use paper and pen and jot down your ideas before coding. Its much easier to figure out problems before you start coding then fixing them after coding. Use Pseudocode or whatever techniques you wish to explore ideas.
+Don't be afraid to use paper and pen and jot down your ideas before coding. Its much easier to figure out problems before you start coding than fixing them after coding. Use Pseudocode or whatever techniques you wish to explore ideas.
