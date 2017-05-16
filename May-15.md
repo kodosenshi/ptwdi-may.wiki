@@ -81,8 +81,11 @@ Can you infer the datatypes for these?:
 // we capitalize them so they're easy to recognize.
 // You don't have to follow this 
 // capitalization rule, its an old-school convention.
-
 const DEFAULT_MAX_LENGTH = 10;
+
+// This could be a const also but I wanted to show
+// both const and var are just placeholders for some data.
+// var you can change its value, const you can't.
 var defaultMessage = " is not the user";
 
 // this is a generic print function
@@ -123,6 +126,7 @@ print(truncate("Some really long text", 2));
 
 // notice no 2nd argument in truncate? why?
 print(truncate("Some really really really long text"));
+
 
 ```
 
