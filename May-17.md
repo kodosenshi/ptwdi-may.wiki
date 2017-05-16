@@ -40,3 +40,68 @@ Can you infer the datatypes for these?:
 * `"My string"`
 * `[0, 1, 2]`
 * `["0", "1", "2"]`
+
+- - -
+## In Class Work  
+
+```javascript
+
+// This is a line comment in Javsascript
+
+/*
+ * This is a block comment in Javascript
+ * It can span as many lines as you need.
+ */
+
+// Constant values can only be set once and by convention
+// we capitalize them so they're easy to recognize.
+// You don't have to follow this 
+// capitalization rule, its an old-school convention.
+
+const DEFAULT_MAX_LENGTH = 10;
+var defaultMessage = " is not the user";
+
+// this is a generic print function
+// we could change this later to print to somewhere else
+
+function print(str) {
+  console.log(str);
+}
+
+function printUsername(username) {
+  if ((username !== "Shaun" ) && (username !== "Bob")) {
+    print(username + defaultMessage);
+  } else {
+    print(username);
+  }
+}
+
+function truncate(str, maxLength) {
+  if (maxLength === undefined) {
+    maxLength = DEFAULT_MAX_LENGTH;
+  }
+  str = str.substr(0, maxLength) + "...";
+  return str;
+}
+
+printUsername("Shaun");
+printUsername("Sally");
+
+// notice that javascript is Case sensitive
+// meaning "shaun" !== "Shaun"
+printUsername("shaun");
+printUsername("Jon");
+
+// Notice How I'm passing the return value
+// from one function as the argument for another
+// function!
+print(truncate("Some really long text", 2));
+
+// notice no 2nd argument in truncate? why?
+print(truncate("Some really really really long text"));
+
+```
+
+You can paste this code directly in the developer tools console in Chrome or Try it in your own Codepen!
+
+![](console.png)
