@@ -23,7 +23,7 @@ Javascript has a lot of built-in Object types (Global Objects) that we work with
 
 For today's class the link is:  
 
-[Codepen](https://codepen.io/kodosenshi/professor/ace7595462fbaff315ebd76e2a0de132) 
+[Codepen](https://codepen.io/kodosenshi/professor/6add4b60c993515ea612ac232dd49471) 
 
 - - -
 
