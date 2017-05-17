@@ -1,27 +1,25 @@
-### Day 11: Javascript!!
-
-**Bash Git Prompt**  
-Sometimes its helpful to see some information about your git state in your shell prompt, there are various tools out there to do this, If you'd like to use this see Fizal for help if you have trouble installing yourself.  
-
-[https://github.com/magicmonty/bash-git-prompt](https://github.com/magicmonty/bash-git-prompt)
-
-![](prompt.png "Git Bash Prompt")
-
-- - -
+### Day 11: More Javascript!!
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 
-* [Intro To Programming](https://canvas.instructure.com/courses/1147990/files/50430147)
-* [Javascript Basics](https://canvas.instructure.com/courses/1147990/files/50430148)
-- - -
-**Some Reference Sites**  
-
-* [Math Order Of Operations](https://www.mathsisfun.com/operation-order-pemdas.html)  
-* CodePen vs JSBin vs JSFiddle [Javascript/HTML/CSS Playgrounds](https://css-tricks.com/forums/topic/codepen-jsfiddle-jsbin/)  
-
+* [Programming Problem Solving](https://canvas.instructure.com/courses/1147990/files/50430145)  
+* [Logic & Loops](https://canvas.instructure.com/courses/1147990/files/50430149)  
 
 - - -
-I'll be using Codepen as we start getting into interactive programming using Javascript. Codepen is a collaborative playground where you can quickly add code that can be shared. You'll be able to follow along easier.
+Everything in Javascript is an Object. What is an Object? An Object is just something that has some properties, and maybe some "methods". Methods are just functions that belong to an Object. For instance the String. ```"Web Dev Class"``` is a String Object. It has both properties and Methods (Remember these are just functions but since they belong to an Object we call them methods). So we can find the length of that String using ```"Web Dev Class".length``` and it would return 13.  
+
+![](string-length.png)   
+
+Javascript has a lot of built-in Object types (Global Objects) that we work with, some common ones are String, Number, Date, Array. You can find all of these along with their available properies and methods here.   
+
+* [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)   
+* [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)   
+* [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)   
+* [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)  
+* [Complete List](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)  
+
+**How would I get today's Date?**     
+![](new-date.png)  
 
 For today's class the link is:  
 
@@ -29,79 +27,5 @@ For today's class the link is:
 
 - - -
 
-
-## Data Type:  
-
-A data type, in programming, is a classification that specifies which type of value a variable has and what type of mathematical, relational or logical operations can be applied to it without causing an error. A string, for example, is a data type that is used to classify text and an integer is a data type used to classify whole numbers.  
-
-Can you infer the datatypes for these?:  
-
-* `6`
-* `"My string"`
-* `[0, 1, 2]`
-* `["0", "1", "2"]`
-
-- - -
 ## In Class Work  
 
-```javascript
-
-// This is a line comment in Javsascript
-
-/*
- * This is a block comment in Javascript
- * It can span as many lines as you need.
- */
-
-// Constant values can only be set once and by convention
-// we capitalize them so they're easy to recognize.
-// You don't have to follow this 
-// capitalization rule, its an old-school convention.
-
-const DEFAULT_MAX_LENGTH = 10;
-var defaultMessage = " is not the user";
-
-// this is a generic print function
-// we could change this later to print to somewhere else
-
-function print(str) {
-  console.log(str);
-}
-
-function printUsername(username) {
-  if ((username !== "Shaun" ) && (username !== "Bob")) {
-    print(username + defaultMessage);
-  } else {
-    print(username);
-  }
-}
-
-function truncate(str, maxLength) {
-  if (maxLength === undefined) {
-    maxLength = DEFAULT_MAX_LENGTH;
-  }
-  str = str.substr(0, maxLength) + "...";
-  return str;
-}
-
-printUsername("Shaun");
-printUsername("Sally");
-
-// notice that javascript is Case sensitive
-// meaning "shaun" !== "Shaun"
-printUsername("shaun");
-printUsername("Jon");
-
-// Notice How I'm passing the return value
-// from one function as the argument for another
-// function!
-print(truncate("Some really long text", 2));
-
-// notice no 2nd argument in truncate? why?
-print(truncate("Some really really really long text"));
-
-```
-
-You can paste this code directly in the developer tools console in Chrome or Try it in your own Codepen!
-
-![](console.png)
