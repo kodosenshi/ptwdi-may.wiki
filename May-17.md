@@ -117,7 +117,7 @@ Notice `string.length - 1` (Why?)
 
 function loopString(str) {
   for(var i = 0; i < str.length - 1; i++) {
-    console.log(i, str[i]);
+    console.log(str[i]);
   }
 }
 ```   
@@ -132,7 +132,7 @@ loopString("Not very long string");
 var a = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 ```   
 - - -
-**Create an array with the numbers 0 - 9 and show how to retrieve from the array where the value is 3 **;  
+**Create an array with the numbers 0 - 9 and show how to retrieve from the array where the value is 3**;  
 
 ```javascript
 var a = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
@@ -141,7 +141,7 @@ a[4];
 ```   
 - - -
 
-**Create an object which has a property color with a value of red, a property speed with a value of 5 and a function setSpeed with an argument to set the speed **;  
+**Create an object which has a property color with a value of red, a property speed with a value of 5 and a function setSpeed with an argument to set the speed**;  
 
 ```javascript
 var obj = {
