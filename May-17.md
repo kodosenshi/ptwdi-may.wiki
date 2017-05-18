@@ -165,7 +165,7 @@ obj.setSpeed(20);
 obj.speed; // now its 20
 ```
 - - -
-## When to use for vs. while vs. do while
+## When to use `for` vs. `while` vs. `do while`
 
 * **use for loop when you know the number of iterations**;
 ```
