@@ -90,20 +90,79 @@ usage:
 loopRange(5, 20);
 ```
 - - -
-**Create a loop that iterates through the string "Web Development" and displays it in the console**;
+**Create function that iterates through the string "Web Development" and displays each character in the console**;    
+
+Notice `str.length - 1` (Why?)
 
 ```javascript
 
 function loopString() {
-  var string = "Web Development";
-  for(var i = 0; i <= string.length; i++) {
-    console.log(i, string[i]);
+  var str = "Web Development";
+  for(var i = 0; i < str.length - 1; i++) {
+    console.log(str[i]);
   }
 }
 ```   
 usage:
 
 ```
-loopString(5, 20);
+loopString();
 ```
 - - -
+**Create function that has one argument (a string), that you iterate and displays each character in the console**;    
+
+Notice `string.length - 1` (Why?)
+
+```javascript
+
+function loopString(str) {
+  for(var i = 0; i < str.length - 1; i++) {
+    console.log(i, str[i]);
+  }
+}
+```   
+usage:
+
+```
+loopString("Not very long string");
+```
+- - -
+**Create an array with the numbers 0 - 9**;    
+```javascript
+var a = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+```   
+- - -
+**Create an array with the numbers 0 - 9 and show how to retrieve from the array where the value is 3 **;  
+
+```javascript
+var a = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+a[4];
+```   
+- - -
+
+**Create an object which has a property color with a value of red, a property speed with a value of 5 and a function setSpeed with an argument to set the speed **;  
+
+```javascript
+var obj = {
+  color: "red",
+  speed: 5,
+  setSpeed: function(speed) {
+    // you can access properties of an object
+    // from within its method
+    // using the 'this' keyword.
+    // 'this' is a reference to the object
+    this.speed = speed;
+  }
+}
+```   
+usage:
+
+```javascript
+obj.color; // "red"
+obj.speed; // 5
+obj.setSpeed(20);
+obj.speed; // now its 20
+```
+- - -
+
