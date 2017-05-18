@@ -29,7 +29,7 @@ For today's class the link is:
 
 ## In Class Work  
 
-**Create a function that adds 5 to a number, return that value**;
+<span style="color:#d94c4c">**Create a function that adds 5 to a number, return that value**</span>   
 
 ```javascript
 
@@ -44,7 +44,7 @@ var sum = add5(10);
 ```
 - - -
 
-**Create a function that adds two numbers and return that value**;
+<span style="color:#d94c4c">**Create a function that adds two numbers and return that value**</span>   
 
 ```javascript
 
@@ -58,7 +58,7 @@ usage:
 var sum = addNum(5, 10);
 ```
 - - -
-**Create a function that has a loop that displays 0 to 20 in the console**;
+<span style="color:#d94c4c">**Create a function that has a loop that displays 0 to 20 in the console**</span>   
 
 ```javascript
 
@@ -74,7 +74,7 @@ usage:
 loop();
 ```
 - - -
-**Create a function that takes 2 arguments to loop through a range between those two numbers and displays in the console**;
+<span style="color:#d94c4c">**Create a function that takes 2 arguments to loop through a range between those two numbers and displays in the console**</span>   
 
 ```javascript
 
@@ -90,7 +90,7 @@ usage:
 loopRange(5, 20);
 ```
 - - -
-**Create function that iterates through the string "Web Development" and displays each character in the console**;    
+<span style="color:#d94c4c">**Create function that iterates through the string "Web Development" and displays each character in the console**</span>    
 
 Notice `str.length - 1` (Why?)
 
@@ -103,13 +103,13 @@ function loopString() {
   }
 }
 ```   
-usage:
+<span style="color:#d94c4c">usage:</span>  
 
 ```
 loopString();
 ```
 - - -
-**Create function that has one argument (a string), that you iterate and displays each character in the console**;    
+<span style="color:#d94c4c">**Create function that has one argument (a string), that you iterate and displays each character in the console**</span>
 
 Notice `string.length - 1` (Why?)
 
@@ -121,18 +121,18 @@ function loopString(str) {
   }
 }
 ```   
-usage:
+<span style="color:#d94c4c">usage:</span>
 
 ```
 loopString("Not very long string");
 ```
 - - -
-**Create an array with the numbers 0 - 9**;    
+<span style="color:#d94c4c">**Create an array with the numbers 0 - 9**</span>  
 ```javascript
 var a = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 ```   
 - - -
-**Create an array with the numbers 0 - 9 and show how to retrieve from the array where the value is 3**;  
+<span style="color:#d94c4c">**Create an array with the numbers 0 - 9 and show how to retrieve from the array where the value is 3**</span>  
 
 ```javascript
 var a = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
@@ -141,7 +141,7 @@ a[4];
 ```   
 - - -
 
-**Create an object which has a property color with a value of red, a property speed with a value of 5 and a function setSpeed with an argument to set the speed**;  
+<span style="color:#d94c4c">**Create an object which has a property color with a value of red, a property speed with a value of 5 and a function setSpeed with an argument to set the speed**</span>  
 
 ```javascript
 var obj = {
@@ -180,7 +180,7 @@ var key = 'color';
 obj[key]; // "red"
 ```
 
-Why do this? **ADVANCED:** Cause sometimes you want to dynamically retrieve or set the values. For instance this loop prints the list of properties and values from the `obj` object, listed in the keys array. Say I have a huge object and I only want to display some of the properties, not all of them, this could be a way.
+<span style="color:#d94c4c">Why do this? **ADVANCED:** Cause sometimes you want to dynamically retrieve or set the values. For instance this loop prints the list of properties and values from the `obj` object, listed in the keys array. Say I have a huge object and I only want to display some of the properties, not all of them, this could be a way.</span>
 ```javascript
 
 var keys = ['color', 'speed']; // loop through these properties
