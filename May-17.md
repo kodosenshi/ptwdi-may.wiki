@@ -165,4 +165,23 @@ obj.setSpeed(20);
 obj.speed; // now its 20
 ```
 - - -
+## When to use for, while dor do-while
 
+* **use for loop when you know the number of iterations**;
+```
+for (var i; i < 10; i++) {
+  
+}
+```   
+* **use while loop when you don't know the number of iterations**;  
+```
+while (!false) {
+
+}
+``` 
+* **use do while loop when you must execute at least 1 loop**
+```
+do {
+
+} while (!false)
+``` 
