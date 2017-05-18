@@ -74,7 +74,7 @@ usage:
 loop();
 ```
 - - -
-**Create a function that takes 2 arguments to loop through a range between those number and displays in the console**;
+**Create a function that takes 2 arguments to loop through a range between those two numbers and displays in the console**;
 
 ```javascript
 
