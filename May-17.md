@@ -164,6 +164,33 @@ obj.speed; // 5
 obj.setSpeed(20);
 obj.speed; // now its 20
 ```
+PREFER to use dot syntax but you can use literal syntax when needed.
+
+```javascript
+obj['color']; // "red"
+obj['speed']; // 5
+obj['setSpeed'](20);
+obj['speed']; // now its 20
+```
+
+You can also substitue a variable instead of using a string directly.
+```javascript
+
+var key = 'color';
+obj[key]; // "red"
+```
+
+Why do this? **ADVANCED:** Cause sometimes you want to dynamically retrieve or set the values. For instance this loop prints the list of properties and values from the `obj` object, listed in the keys array. Say I have a huge object and I only want to display some of the properties, not all of them, this could be a way.
+```javascript
+
+var keys = ['color', 'speed']; // loop through these properties
+for(var i=0; i < keys.length; i++) {
+  console.log(keys[i], "=", obj[keys[i]]);
+}
+```
+
+![](loop.png)
+
 - - -
 ## When to use `for` vs. `while` vs. `do while`
 
