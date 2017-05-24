@@ -9,3 +9,5 @@
 * [May 14 - Git/Github](https://github.com/kodosenshi/ptwdi-may/wiki/May-14)
 * [May 15 - Intro Programming/Javascript](https://github.com/kodosenshi/ptwdi-may/wiki/May-15)
 * [May 17 - More Javascript!](https://github.com/kodosenshi/ptwdi-may/wiki/May-17)
+* [May 22 - More Javascript! Recap](https://github.com/kodosenshi/ptwdi-may/wiki/May-22)
+* [May 24 - Advanced Javascript](https://github.com/kodosenshi/ptwdi-may/wiki/May-24)
