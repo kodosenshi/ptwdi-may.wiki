@@ -7,7 +7,7 @@
 
 - - -
 
-Constructor Functions
+Object Oriented Javascript - Constructor Functions
 ```
 var Person = function(name) {
   var age;
@@ -52,7 +52,10 @@ robot = new Robot("Boutros");
 
 person.info(); // Name: Bob Type: human
 robot.info();
+```
 
+Using Object.create to create new objects
+```
 var skywalker = Object.create(Person);
 skywalker.name = 'Anakin Skywalker';
 
