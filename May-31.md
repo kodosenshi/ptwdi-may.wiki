@@ -7,6 +7,9 @@
 
 - - -
 
+[Codepen for this class](https://codepen.io/kodosenshi/professor/c734ad569e7957587d8ef594ff8177bc/)   
+- - -
+
 ## Object Oriented Javascript - Constructor Functions
 ```
 var Person = function(name) {
