@@ -9,8 +9,11 @@
 
 Constructor Functions
 ```
-var Person = function() {
+var Person = function(name) {
   var age;
+
+  this.name = name;
+  this.type = 'human';
 
   this.setAge = function(val) {
     age = val;
@@ -30,4 +33,29 @@ var Person = function() {
 Person.prototype.setName = function(name) {
   this.name = name;
 }
+
+Person.prototype.info = function(){
+  console.log("Name:", this.name, "Type:", this.type);
+}
+
+var Robot = function(name) {
+  Person.apply(this, arguments);
+  this.name = name;
+  this.type = 'robot';
+}
+
+Robot.prototype = Object.create(Person.prototype); // Set prototype to Person's
+Robot.prototype.constructor = Robot;   // Set constructor back to Robot
+
+person = new Person("Bob");
+robot = new Robot("Boutros");
+
+person.info(); // Name: Bob Type: human
+robot.info();
+
+var skywalker = Object.create(Person);
+skywalker.name = 'Anakin Skywalker';
+
+// why doesn't this work?
+skywalker.info();
 ```
