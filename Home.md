@@ -12,3 +12,4 @@
 * [May 22 - More Javascript! Recap](https://github.com/kodosenshi/ptwdi-may/wiki/May-22)
 * [May 24 - Advanced Javascript](https://github.com/kodosenshi/ptwdi-may/wiki/May-24)
 * [May 31 - Dom Manipulation / Events / Object Oriented Programming](https://github.com/kodosenshi/ptwdi-may/wiki/May-31)
+* [Jun 4 - Object Oriented Programming / JQuery](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-4)
