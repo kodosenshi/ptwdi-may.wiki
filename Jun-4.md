@@ -41,6 +41,8 @@ Person.prototype.info = function(){
   console.log("Name:", this.name, "Type:", this.type);
 }
 
+// How can we "extend" an Object to create new objects based on another
+
 var Robot = function(name) {
   Person.apply(this, arguments);
   this.name = name;
