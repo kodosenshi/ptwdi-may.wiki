@@ -1,4 +1,4 @@
-### Day 11: Javascript!!
+### Day 7: Javascript!!
 
 **Bash Git Prompt**  
 Sometimes its helpful to see some information about your git state in your shell prompt, there are various tools out there to do this, If you'd like to use this see Fizal for help if you have trouble installing yourself.  

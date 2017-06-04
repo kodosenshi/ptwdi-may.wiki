@@ -1,4 +1,4 @@
-### Day 11: More Javascript Recap and Workshop!!
+### Day 10: More Javascript Recap and Workshop!!
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 

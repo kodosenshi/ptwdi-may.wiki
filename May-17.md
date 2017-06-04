@@ -1,4 +1,4 @@
-### Day 11: More Javascript!!
+### Day 8: More Javascript!!
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 

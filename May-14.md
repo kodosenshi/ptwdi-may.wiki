@@ -1,4 +1,4 @@
-### Day 10: Git Basics & Github.com
+### Day 6: Git Basics & Github.com
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 
