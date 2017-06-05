@@ -61,7 +61,7 @@ robot.info();
 
 ## Using Object.create to create new objects
 ```
-var skywalker = Object.create(Person);
+var skywalker = Object.create(Person.prototype);
 skywalker.name = 'Anakin Skywalker';
 
 // why doesn't this work?
