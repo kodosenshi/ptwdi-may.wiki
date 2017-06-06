@@ -90,7 +90,7 @@ var bob = new Admin('bob', 'barker');
 bob.printName() // printName is undefined
 ```
 
-with:
+but with that line:
 
 ```Admin.prototype = new User();```
 
