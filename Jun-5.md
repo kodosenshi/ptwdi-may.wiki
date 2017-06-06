@@ -100,3 +100,12 @@ bob.printName() // bob barker
 ```
 
 #### Remember javascript uses an object instances `__proto__` property to search for properties in its parent if it doesn't find that property. Without correctly setting its prototype it will only inherit from Object!
+
+### Function.bind vs Function.call vs Function.apply   
+All 3 of these can change the context (owner) object
+
+* [https://www.w3schools.com/js/js_function_call.asp](https://www.w3schools.com/js/js_function_call.asp)   
+
+* [http://gitmeet.com/post/this-keyword-in-javascript-and-call-vs-apply-vs-bind-concept](http://gitmeet.com/post/this-keyword-in-javascript-and-call-vs-apply-vs-bind-concept)   
+
+* [https://codequs.com/p/r1OEfXPY/javascript-call-apply-vs-bind/](https://codequs.com/p/r1OEfXPY/javascript-call-apply-vs-bind/)
