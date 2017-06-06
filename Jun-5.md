@@ -94,4 +94,4 @@ var bob = new Admin('bob', 'barker');
 bob.printName() // bob barker
 ```
 
-#### Remember javascript uses an object instances __proto__ property to search for properties in its parent if it doesn't find that property. Without correctly setting its prototype it will only inherit from Object!
+#### Remember javascript uses an object instances `__proto__` property to search for properties in its parent if it doesn't find that property. Without correctly setting its prototype it will only inherit from Object!
