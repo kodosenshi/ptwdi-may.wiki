@@ -26,6 +26,10 @@ function User(fname, lname, email){
   } 
 }
 
+User.prototype.printName = function() {
+  console.log(this.name());
+}
+
 function Admin(){
   this.admin = true
   User.apply(this, arguments); // Call parent constructor with admin prototype context.
@@ -39,3 +43,55 @@ bob = new Admin();
 bob.admin // true
 
 ```
+
+### Admin.prototype = new User();
+
+```
+/*
+ *
+ * There is some question whey we need to use
+ *
+ *    Admin.prototype = new User();
+ *
+ * well although new instances of Admin will get
+ * all the properties defined in constructor of User:
+ *
+ *    this.fname = fname;
+ *    this.lname = lname;
+ *    this.email = email;
+ *    this.name = function(){
+ *      return this.fname + " " + this.lname;
+ *    } 
+ * 
+ * it will not inherit any of User's properties from the prototype chain, 
+ * so instance.__proto__ will be equal to Admin.prototype.
+ * this means its unable to look up the prototype chain for its parents
+ * properties beyond Object which is its parent.
+ *
+ *
+ * Admin.prototype = new User();
+ *
+ * instance.__proto__ =  Admin.prototype = new User();
+ * it can now access all of User prototype properties
+ * and its ancestors prototype properties
+
+ ```
+You  can test this!. Try removing the line   
+
+```Admin.prototype = new User();```
+
+```
+var bob = new Admin('bob', 'barker');
+bob.printName() // printName is undefined
+```
+
+with:
+
+```Admin.prototype = new User();```
+
+```
+var bob = new Admin('bob', 'barker');
+bob.printName() // bob barker
+```
+
+#### Remember javascript uses an object instances __proto__ property to search for properties in its parent if it doesn't find that property. Without correctly setting its prototype it will only inherit from Object!
