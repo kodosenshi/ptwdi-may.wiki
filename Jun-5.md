@@ -64,7 +64,11 @@ bob.admin // true
  *    } 
  * 
  * it will not inherit any of User's properties from the prototype chain, 
- * so instance.__proto__ will be equal to Admin.prototype.
+ * so instance.__proto__ will be equal to 
+ * Admin instance prototype and NOT User instance prototype
+ * like we'd expect.
+ * __proto__ is supposed to be a reference to its parent's prototype not itself
+ * unless it parent doesn't exist.
  * this means its unable to look up the prototype chain for its parents
  * properties beyond Object which is its parent.
  *
