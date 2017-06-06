@@ -70,8 +70,13 @@ bob.admin // true
  *
  *
  * Admin.prototype = new User();
+ * 
+ * var bob = new Admin();
  *
- * instance.__proto__ =  Admin.prototype = new User();
+ * this does the following:
+ * bob.__proto__ is equal to Admin.prototype which is equal to new User();
+ * bob.__proto__ = Admin.prototype = new User()
+ *
  * it can now access all of User prototype properties
  * and its ancestors prototype properties
 
