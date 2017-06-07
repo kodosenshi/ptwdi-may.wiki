@@ -12,7 +12,7 @@ Download Postman:
 
 - - -
 
-[Codepen for this class](https://codepen.io/kodosenshi/professor/461dd62ade49e73172bc098748073b9d/)   
+[Codepen for this class](https://codepen.io/kodosenshi/professor/2026647d69d861f6ccd527bf4fdee4bc)   
 - - -
 
 ## Object Oriented Javascript - Constructor Functions
