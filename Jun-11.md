@@ -131,13 +131,139 @@ $.ajax({
 
 - - -
 
-### Function.bind vs Function.call vs Function.apply
-**Yes you'll likely be asked about this in a job interview**   
+## AJAX Movie Example
+[https://repl.it/IgKr/33](https://repl.it/IgKr/33)
 
-All 3 of these can change the context (owner) object   
+#### HTML
 
-* [https://www.w3schools.com/js/js_function_call.asp](https://www.w3schools.com/js/js_function_call.asp)   
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>repl.it</title>
+    <link href="index.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <script src="index.js"></script>
+    <input name="q">
+    <button class="searchbtn">Search</button>
+    <div id="playlist">
+      <div class="movie">
+        <h4></h4>
+        <p></p>
+      </div>
+    </div>
+  </body>
+</html>
+```
 
-* [http://gitmeet.com/post/this-keyword-in-javascript-and-call-vs-apply-vs-bind-concept](http://gitmeet.com/post/this-keyword-in-javascript-and-call-vs-apply-vs-bind-concept)   
+#### CSS
 
-* [https://codequs.com/p/r1OEfXPY/javascript-call-apply-vs-bind/](https://codequs.com/p/r1OEfXPY/javascript-call-apply-vs-bind/)
+```css
+#playlist {
+  max-width: 80%;
+  border: 1px solid #efefef;
+  padding: 10px;
+  margin-top: 30px;
+  display: none;
+}
+
+#playlist.hasMovies {
+  display: block;
+}
+
+.movie {
+  border-bottom: 1px solid;
+  padding-bottom: 30px;
+}
+
+.movie:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.movie img {
+  float: left;
+  margin-right: 10px;
+  max-width: 50%;
+}
+```
+
+#### JS
+
+```js
+var $ = require('jquery');
+
+$(function(){
+  
+  // THIS SEARCH DOES 2 MAIN THINGS!! IT SEARCHES AND IT RENDERS THE RESULTS
+  // SHOULDN'T OUR FUNCTION DO 1 THING??
+  // WE SHOULD MOVE THE RENDER PART INTO ITS OWN FUNCTION.
+  // OUR RENDER FUNCTION SHOULD TAKE AN OBJECT AS AN ARGUMENT WITH THESE PROPERTIES
+  /* 
+    render({
+       title,
+       plot,
+       poster
+    });
+  */
+  
+  function search(title) {
+      $.ajax({
+        type: "GET",
+        url: 'https://www.omdbapi.com/',
+        data: {
+          apiKey: '1a18ddb3',
+          t: title
+        },
+        success: function (response) {
+          
+          // if no movie found
+          if(typeof response.Title === 'undefined') {
+            $("#playlist").removeClass('hasMovies');
+            return;
+          }
+          var playlist = document.getElementById('playlist');
+          var movieElem = playlist.querySelector('.movie');
+          var titleElem = playlist.querySelector('h4');
+          var copyElem = playlist.querySelector('p');
+          titleElem.innerText = response.Title;
+          copyElem.innerText = response.Plot;
+          
+          $("#playlist").addClass('hasMovies');
+          
+          // remove the old image before adding a new one
+          // you could just update the src of the old image too!
+          // this is something you should test to see which way you
+          // prefer
+          
+          $("#playlist img").remove();
+          
+          if(typeof response.Poster !== 'undefined') {
+            var img = document.createElement('img');
+            img.src = response.Poster;
+            $(movieElem).prepend($(img));
+          }
+          
+        }, 
+        error: function (xhr, status) {
+            console.log(status);
+        }
+      });
+  }
+  
+  // these both do the same thing! Can't we move have both of these
+  // call the same function??
+  
+  $('.searchbtn').on('click', function(){
+    search($('[name=q]').val())
+  })
+  
+  $('[name=q]').on('keyup', function(){
+    search($('[name=q]').val())
+  })
+})
+```
