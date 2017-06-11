@@ -13,7 +13,7 @@ Download Postman:
 
 [Codepen for this class](https://codepen.io/kodosenshi/professor/d79dc051c9d1fc00c7cd81fd01dac174) 
 
-[Example: Class Methods](https://repl.it/IgLL/0)   
+[Example: Class Methods](https://repl.it/IgLL/1)   
 [Example: AJAX Repl.it for this class](https://repl.it/IgKr/0)  
 - - -
 
