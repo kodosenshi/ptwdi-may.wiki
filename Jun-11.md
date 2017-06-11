@@ -16,6 +16,46 @@ Download Postman:
 [Repl.it for this class](https://repl.it/IgKr/0)  
 - - -
 
+## Class Methods vs Instance Methods
+
+So far we have been creating methods that are added to an instance of our objects. for instance the move method below is an instance methods, every instance has this function and we call this method from an instance of Car not Car itself:      
+
+```
+function Car() {
+    this.move = function() {
+
+    }
+}
+
+var toyota = new Car();
+toyota.move();
+```    
+
+But we can add methods directly to Car and we call these Class Methods. This is different from instance methods in that they have no relationship to the created instances. Since everything is javascript is an Object, a class method is just a property of the Car object but it can not reference the `this` property since it has no relationship to the created instances.  
+
+```
+function Car() {
+    if(!Car.cars || !Car.cars.length) {
+        Car.cars = [];
+    }
+    this.getNumCars = function() {
+        console.log(Car.getNumberOfCars()) // 1, YES!! Why?
+    }
+    Car.cars.push(this);
+}
+
+Car.getNumberOfCars = function() {
+    return Car.cars.length;
+}
+
+Car.printCars = function() {
+    console.log(this.cars) // NO - ERROR!! Why?
+}
+
+var toyota = new Car();
+Car.getNumberOfCars() // 1
+```  
+
 ## jQuery
 
 A page can't be manipulated safely until the document is "ready." jQuery detects this state of readiness for you. Code included inside $( document ).ready() will only run once the page Document Object Model (DOM) is ready for JavaScript code to execute. Code included inside $( window ).on( "load", function() { ... }) will run once the entire page (images or iframes), not just the DOM, is ready.   
