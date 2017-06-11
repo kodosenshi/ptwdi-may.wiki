@@ -11,7 +11,9 @@ Download Postman:
 
 - - -
 
-[Codepen for this class](https://codepen.io/kodosenshi/professor/2026647d69d861f6ccd527bf4fdee4bc)   
+[Codepen for this class](https://codepen.io/kodosenshi/professor/d79dc051c9d1fc00c7cd81fd01dac174) 
+
+[Repl.it for this class](https://repl.it/IgKr/0)  
 - - -
 
 ## jQuery

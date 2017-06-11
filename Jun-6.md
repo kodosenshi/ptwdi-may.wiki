@@ -1,4 +1,4 @@
-### Day 14: Object Oriented Programming / JQuery / HTTP / JSON - Ajax
+### Day 15: Object Oriented Programming / JQuery / HTTP / JSON - Ajax
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 
