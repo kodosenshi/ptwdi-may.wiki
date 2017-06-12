@@ -1,4 +1,4 @@
-### Day 17: HTTP / JSON - Ajax / Promises
+### Day 18: HTTP / JSON - Ajax / Promises
 
 **Lecture Slides** *(Must be logged into Canvas to see slides)*
 
