@@ -22,3 +22,10 @@ Follow Eric Elliot on Medium!
 [Great Article on Promises](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-promise-27fc71e77261)
 - - -
 
+```javascript
+fetch(url)
+  .then(process)
+  .then(save)
+  .catch(handleErrors)
+```
+
