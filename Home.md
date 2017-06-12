@@ -16,3 +16,4 @@
 * [Jun 5 - Object Oriented Programming / HTTP / JSON - Ajax](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-5)
 * [Jun 6 - Object Oriented Programming / HTTP / JSON - Ajax](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-6)
 * [Jun 11 - HTTP / JSON - Ajax](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-11)
+* [Jun 12 - HTTP / JSON - Ajax / Promises](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-12)
