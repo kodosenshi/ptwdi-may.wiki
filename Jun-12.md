@@ -23,7 +23,39 @@ Follow Eric Elliot on Medium!
 - - -
 
 ```javascript
-fetch(url)
+
+function fetch(url) {
+  return new Promise(function(resolve){
+     setTimeout(function(){ 
+        console.log('fetch');
+		resolve('fetch');
+ 	 }, 2000);
+  });
+}
+
+function process(previous) {
+  return new Promise(function(resolve){
+     setTimeout(function(){ 
+        console.log(previous, 'process');
+		resolve('process');
+ 	 }, 2000);
+  });
+}
+
+function save(previous) {
+  return new Promise(function(resolve){
+     setTimeout(function(){ 
+        console.log(previous, 'save');
+		resolve('save');
+ 	 }, 2000);
+  });
+}
+
+function handleErrors(error) {
+  console.error(error);
+}
+
+fetch('test')
   .then(process)
   .then(save)
   .catch(handleErrors)
