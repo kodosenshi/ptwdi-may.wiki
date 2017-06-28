@@ -6,3 +6,8 @@
 
 - - -
 
+## Installation Steps
+1. Go to [https://nodejs.org](https://nodejs.org)
+2. Click the LTS download button
+3. Open Installer
+4. Follow prompts to complete the installation
