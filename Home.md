@@ -19,3 +19,5 @@
 * [Jun 12 - HTTP / JSON - Ajax / Promises](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-12)
 * [Jun 14 - HTTP / JSON - Ajax / Promises](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-14)
 * [Jun 28 - Intro To Node](https://github.com/kodosenshi/ptwdi-may/wiki/Jun-28)
+* [Jul 02 - Modules and Packages](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-02)
+* [Jun 03 - EventEmitter and File I/O](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-03)
