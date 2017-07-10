@@ -5,6 +5,13 @@
 * [Callbacks Deep Dive](https://canvas.instructure.com/courses/1147990/files/50430167) 
 * [Event Emitter](https://canvas.instructure.com/courses/1147990/files/50430183) 
 * [Node File I/O](https://canvas.instructure.com/courses/1147990/files/50430169) 
+* [Countries Info App](https://canvas.instructure.com/courses/1147990/files/50430214) 
+* [Elevator App](https://canvas.instructure.com/courses/1147990/files/50430213) 
+
+## Workshop Files   
+[Countries Info App PDF](Country_Info_App.pdf)   
+[Countries Info Data (countries.json)](countries.json)   
+[Elevator App PDF](Elevator_App.pdf)
 
 ## Additional Resources
 **[Tutorial Teachers: Node.js Module Exports](http://www.tutorialsteacher.com/nodejs/nodejs-module-exports)**  
