@@ -63,7 +63,7 @@ I call for cable installation. This takes some time to process. So it accepts 1 
 function cableInstallation(func) {
   func(null, 'Friday at 2: 400 dollars')
   // example with error
-  func(new Error('Unable to setup a time for installation'));
+  // func(new Error('Unable to setup a time for installation'));
 }
 ```
 
