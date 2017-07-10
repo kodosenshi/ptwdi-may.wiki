@@ -68,6 +68,8 @@ function cableInstallation(func) {
 ```
 
 ***USAGE:*** since `cableInstallation` takes time, I pass it a function as the first argument. That function takes 2 arguments an error if there was one as the first argument and a message as the 2nd argument.
+
+```
 cableInstallation(function(err, priceMessage){
    if(err) {
 	  console.log(err)
@@ -75,6 +77,7 @@ cableInstallation(function(err, priceMessage){
    }
    console.log(priceMessage)
 })
+```
 
 - - - 
 ```js
