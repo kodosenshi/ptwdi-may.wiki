@@ -55,11 +55,19 @@ sum(5, 6, function(val) {
 });
 ```
 
+**Error First callback function examples**   
+
+I call for cable installation. This takes some time to process. So it accepts 1 argument, a function to callback sometime later. When finished, it calls the callback function with an Error as the first argument and it gives me a status message as the 2nd argument.  If no Error you can pass null instead
+
 ```js
 function cableInstallation(func) {
   func(null, 'Friday at 2: 400 dollars')
+  // example with error
+  func(new Error('Unable to setup a time for installation'));
 }
+```
 
+***USAGE:*** since `cableInstallation` takes time, I pass it a function as the first argument. That function takes 2 arguments an error if there was one as the first argument and a message as the 2nd argument.
 cableInstallation(function(err, priceMessage){
    if(err) {
 	  console.log(err)
@@ -67,8 +75,8 @@ cableInstallation(function(err, priceMessage){
    }
    console.log(priceMessage)
 })
-```
 
+- - - 
 ```js
 function logistics(n1, n2, callback) {
    // calculate shipping
@@ -87,7 +95,7 @@ logistics(3, 9, function(err, data) {
    console.log(data)
 })
 ```
-
+- - - 
 ```js
 function logistics(type, callback) {
   try {
