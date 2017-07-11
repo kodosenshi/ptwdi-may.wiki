@@ -23,3 +23,4 @@
 * [Jul 03 - EventEmitter and File I/O](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-03)
 * [Jul 05 - EventEmitter and File I/O](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-05)
 * [Jul 09 - EventEmitter and File I/O](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-09)
+* [Jul 10 - EventEmitter](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-10)
