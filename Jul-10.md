@@ -106,7 +106,7 @@ meow.emitter.on('bark', function() {
 woof.emitter.emit('bark');
 ```
 
-We have an AC and a remote for the AC. When the remote it clicked have the AC change temp. The remote or the AC don't know of each other they communicate through the **SAME!** emitter. So they must communicate through the same emitter. So all though you can create as many emitters as you want on objects that use the same emitter can listen for the events it emits. For instance there are thousands of radio stations emitting over the radio waves but you can only **listen** to a station if you tune into the frequency it emits on. This is akin to having the same emitter in code. 
+We have an AC and a remote for the AC. When the remote is clicked have the AC change temp. The remote or the AC don't know of each other they communicate through the **SAME!** emitter. So they must communicate through the same emitter. So all though you can create as many emitters as you want on objects that use the same emitter can listen for the events it emits. For instance there are thousands of radio stations emitting over the radio waves but you can only **listen** to a station if you tune into the frequency it emits on. This is akin to having the same emitter in code. 
 
 ```js
 
