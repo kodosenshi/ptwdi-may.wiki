@@ -132,4 +132,33 @@ ac.on('changeTemp', function(temp) {
 remote.emitter.emit('changeTemp', 100)
 remote.emitter.emit('changeTemp', 80)
 
+```   
+
+Here is an example when using an emitter.   
+[https://repl.it/JXlf/1](https://repl.it/JXlf/1)    
+
+```js
+const EventEmitter = require('events');
+
+const myEmitter = new EventEmitter();
+
+function Person(emitter) {
+  this.on = emitter.on.bind(emitter);
+  this.emit = emitter.emit.bind(emitter);
+}
+
+function Crowd(emitter) {
+  this.on = emitter.on.bind(emitter);
+  this.emit = emitter.emit.bind(emitter);
+}
+
+const shaun = new Person(myEmitter);
+const ptwdi = new Crowd(myEmitter);
+
+ptwdi.on('listen class', function(word) {
+  console.log('what was said?', words);
+});
+
+shaun.emit('listen class', 'Welcome!');
+
 ```
