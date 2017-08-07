@@ -75,7 +75,10 @@ CREATE TABLE `comments` (
 );
 ```   
 
-The key part here is we've created an `article_id` column that references `articles.id`. This is called a `foreign key`. Allows us to find all comments related to a specific article. Note also `ON DELETE CASCADE `, this means when an article is deleted it will also delete the related comments. This is really important as we don't want comments not associated with an article in our database.   
+The key part here is we've created an `article_id` column that references `articles.id`. This is called a `foreign key`. Allows us to find all comments related to a specific article. Note also `ON DELETE CASCADE `, this means when an article is deleted it will also delete the related comments. This is really important as we don't want comments not associated with an article in our database.  
+
+Note I'm using whitespace to make the SQL statements easier to read, they don't affect the query.   
+
 #### Add (Insert) a couple of articles
 
 ```sql
@@ -139,4 +142,3 @@ select articles.id, articles.title, comments.name, comments.comment from article
 
 ![Joins](joins2.png)   
 
-Note I'm using whitespace to make the SQL statements easier to read, they don't affect the query.
