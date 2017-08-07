@@ -105,7 +105,7 @@ select * from articles;
 select * from articles limit 1;
 ```
 
-#### Select only 1 article with all columns by start (offset) from the 2nd article. Note: This is how we page through thousands of records. We don't return all records we return a small set, for since 50 at a time.
+#### Select only 1 article with all columns by start (offset) from the 2nd article. Note: This is how we page through thousands of records. We don't return all records we return a small set, for instance 50 at a time.
 
 ```sql
 select * from articles limit 1 offset 1;
