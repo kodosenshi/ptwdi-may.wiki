@@ -137,6 +137,6 @@ select articles.id, articles.title, comments.name, comments.comment from article
   where articles.id = 1;
 ```   
 
-![Joins](joins.png)   
+![Joins](joins2.png)   
 
 Note I'm using whitespace to make the SQL statements easier to read, they don't affect the query.
