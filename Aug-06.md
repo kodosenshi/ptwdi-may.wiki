@@ -128,7 +128,7 @@ select id, title from articles
 #### Select An article by its ID with only id and title columns and all comments related to that article. 
 We `join` two tables together by using the ***join*** statement.   
 
-[Joins](https://www.w3schools.com/sql/sql_join.asp)
+[Read More about Joins!!!](https://www.w3schools.com/sql/sql_join.asp)
 
 ```sql
 select articles.id, articles.title, comments.name, comments.comment from articles 
