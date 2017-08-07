@@ -26,3 +26,8 @@
 * [Jul 10 - EventEmitter](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-10)
 * [Jul 24 - Express / Views & Templating - Simple Blog](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-24)
 * [Jul 26 - Express / Views & Templating - Simple Blog](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-26)
+* [Jul 26 - Express / Views & Templating - Simple Blog](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-26)
+* [Jul 30 - Express / MVC](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-30)
+* [Jul 31 - Express / MVC](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-31)
+* [Aug 2 - Database Theory](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-02)
+* [Aug 6 - Database Theory](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-06)
