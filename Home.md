@@ -29,5 +29,6 @@
 * [Jul 26 - Express / Views & Templating - Simple Blog](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-26)
 * [Jul 30 - Express / MVC](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-30)
 * [Jul 31 - Express / MVC](https://github.com/kodosenshi/ptwdi-may/wiki/Jul-31)
-* [Aug 2 - Database Theory](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-02)
-* [Aug 6 - Database Theory](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-06)
+* [Aug 2 - Database Theory / MySQL](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-02)
+* [Aug 6 - Database Theory / MySQL / Postgres](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-06)
+* [Aug 9 - Sequelize](https://github.com/kodosenshi/ptwdi-may/wiki/Aug-09)
