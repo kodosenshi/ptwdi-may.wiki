@@ -50,7 +50,7 @@ Article.sync();
 
 #### Find All From Model   
 
-sync database to model definition (callback and promise)  
+Find all from model (callback and promise)  
 
 ```js
 function findAll(callback) {
@@ -70,7 +70,7 @@ findAll(function(err, articles) {
 })
 ```   
 
-sync database to model definition promise only
+Find all from model promise only
 
 ```js
 function findAll() {
