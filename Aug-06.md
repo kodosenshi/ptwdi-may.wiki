@@ -32,6 +32,8 @@ We'll begin to update our blog to use a database instead of an array or flat-fil
 
 ## In Class Work  
 
+[Blog: MVC - Postgres](https://github.com/kodosenshi/express-test-app/tree/mvc-postgres)   
+
 #### Create our database for our blog   
 
 ```sql
